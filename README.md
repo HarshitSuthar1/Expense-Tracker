@@ -1,16 +1,31 @@
-# expense_tracker
+# Flutter Modern Animated Expense Tracker
 
-A new Flutter project.
+A modern, dark-themed expense tracker app built with Flutter featuring animated charts, glassmorphism cards, and smooth transitions.
+
+---
+
+## Features
+
+- **Dark Mode UI** with glassmorphism-style cards  
+- **Animated Pie & Bar Charts** using `fl_chart`  
+- **Animated Counters** and smooth UI transitions  
+- **Add Expense Modal** with animated category icons  
+- **Simple State Management** using `Provider`  
+- **Lottie Success Animation** on adding expenses (optional)  
+
+---
+
+## Screenshots
+
+*(Add your screenshots here for better visuals in the repo)*
+
+---
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+Follow these steps to set up the project:
 
-A few resources to get you started if this is your first Flutter project:
+1. **Create a new Flutter project:**
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter create expense_tracker
